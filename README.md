@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html lang="fa">
-<head>
+<ead>
 <meta charset="UTF-8">
 <title>🌈 Rainbow Water Simulation</title>
 <meta name="viewport" content="width=device-width, initial-scale=1">
